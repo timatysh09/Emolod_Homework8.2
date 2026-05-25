@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Додавання товару</title>
+
+    <link rel="stylesheet" href="./product.css">
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <h1>Додавання товару</h1>
+
+        <form id="productForm">
+
+            <div class="form-group">
+                <label for="productCodeId">
+                    Торговий код товару
+                </label>
+
+                <input
+                    type="text"
+                    id="productCodeId"
+                    name="productCodeName"
+                    required
+                >
+            </div>
+
+
+            <div class="form-group">
+                <label for="productNameId">
+                    Назва товару
+                </label>
+
+                <input
+                    type="text"
+                    id="productNameId"
+                    name="productName"
+                    required
+                >
+            </div>
+
+
+            <div class="form-group">
+                <label for="descriptionId">
+                    Опис товару(необов’язкове поле)
+                </label>
+
+                <textarea
+                    id="descriptionId"
+                    name="descriptionName"
+                ></textarea>
+            </div>
+
+
+            <div class="form-group">
+                <label for="priceId">
+                    Ціна
+                </label>
+
+                <input
+                    type="number"
+                    id="priceId"
+                    name="priceName"
+                    required
+                >
+            </div>
+
+
+            <div class="form-group">
+                <label for="countId">
+                    Кількість
+                </label>
+
+                <input
+                    type="number"
+                    id="countId"
+                    name="countName"
+                    required
+                >
+            </div>
+
+
+            <div class="form-group">
+                <label for="discountId">
+                    Скидка %
+                </label>
+
+                <input
+                    type="number"
+                    id="discountId"
+                    name="discountName"
+                >
+            </div>
+
+
+            <div class="form-group">
+                <label for="discountDateId">
+                    Дата закінчення скидки
+                </label>
+
+                <input
+                    type="date"
+                    id="discountDateId"
+                    name="discountDateName"
+                >
+            </div>
+
+
+            <button type="submit">
+                Додати товар
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="./productScript.js"></script>
+
+</body>
+</html>
